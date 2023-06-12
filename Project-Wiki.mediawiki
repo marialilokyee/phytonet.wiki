@@ -31,6 +31,7 @@ Prototype v2
 ### 4. Power monitoring
 INA219 current and voltage sensor circuit
 Data logging to Thingspeak
+![](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/BPV%20power%20output%20monitor.png)
 
 ### 5. Algae solar cell Electrochemical characterization
 Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
@@ -42,4 +43,5 @@ Measure light intensity in Wm-2 and umol-2s-1
 Measure temperature in ℃
 Measure voltage in μV or mV
 Measure current in μA or mA
+![](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/BPV%20power%20output%20monitor.png)
 
