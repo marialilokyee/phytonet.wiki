@@ -32,4 +32,14 @@ Prototype v2
 INA219 current and voltage sensor circuit
 Data logging to Thingspeak
 
-### 5. Algae solar cell Bioelectrical characterization
+### 5. Algae solar cell Electrochemical characterization
+Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
+
+The BPV voltage is measured at variable external loads (170Ω-10MΩ).
+Peak power and current measurement:
+Put the BPV seet up under stable light source/ use sensor to log the variation of light intensity 
+Measure light intensity in Wm-2 and umol-2s-1
+Measure temperature in ℃
+Measure voltage in μV or mV
+Measure current in μA or mA
+
