@@ -1,8 +1,8 @@
 
 Welcome to the Phytonet project documentation! I keep documenting my research process here to share the development of the project and the lessons learned. 
 
-## Sections:
-### 1. Canal phytoplankton Sampling
+Sections:
+## 1. Canal phytoplankton Sampling
 
 Date: 17/11/2022
 **Materials & Equipment:**
@@ -64,16 +64,17 @@ next deployment.
 Microscopic Images of plankton community in Regent's Canal:
 ![Canal plankton community](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/phytoplankton-community.png)
 
-### 2. Biofilm formation experiment
+## 2. Biofilm formation experiment
 ![Biofilm formation experiment ](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/biofilm%20experiment.jpeg)
 
-### 3. Algae solar cell prototypes
-####Prototype v1
+## 3. Algae solar cell prototypes
+### Prototype v1
 
 Prototype v1 design:
-![anode](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/prototype%20v2%20copy.jpeg)
+![anode](https://github.com/marialilokyee/phytonet/blob/0ba54b1826487fd5faab03bf3366e6c48eb58fa3/Photos/prototype%20v1%20anode%20design.jpg)
 Anode
 ![cathode](https://github.com/marialilokyee/phytonet/blob/0ba54b1826487fd5faab03bf3366e6c48eb58fa3/Photos/Cathode_200x200_Drawing%20v17.jpg)
+Cathode
  
 ![prototype v1 internal structure](https://github.com/marialilokyee/phytonet/blob/28cbf76bbb96bb9e6d28b7c147e5343c0b29bd67/Photos/prototype%20v1_inner.jpeg)
 prototype v1 internal structure
@@ -87,8 +88,7 @@ Fully assembled with aluminum anode and cathode (top view)
 
 
 Test in the water tank
-
-Test result:
+![prototype v1 in water tank test](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/prototype%20v1_test1.jpeg)
 A few issues are found.
 - The fully assembled unit is quite heavy as there are lots of metal parts.
 - There are several leakages along the edges. 
@@ -97,20 +97,26 @@ Next step:
 - explore different material use and shape of the cathode design
 - reduce the number of holes and openings between the cathode inner cavity and outside to minimize the chance of water leaks into the chamber
 
-#### Prototype v2
+### Prototype v2
 Prototype v2 design:
 ![prototype v2 design diagram](https://github.com/marialilokyee/phytonet/blob/0ba54b1826487fd5faab03bf3366e6c48eb58fa3/Photos/prototype%20v2_design%20diagram.png)
 
 ![BPV prototype v2 parts](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/prototype%20v2%20copy.jpeg)
 Parts to be assembled of prototype v2
 
-### 4. Power monitoring
+![Algae solar cell wiring diagram](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/algae%20solar%20cell_in%20series.png)
+Algae solar cell wiring diagram
+
+![Connecting 4 algae solar cells in series](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/wiring_in%20series.jpeg)
+Connecting 4 algae solar cells in series
+
+## 4. Power monitoring
 INA219 current and voltage sensor circuit
 Data logging to Thingspeak
 Thinkspeak channel: [here](https://thingspeak.com/channels/2088221)
 ![Thingspeak Power Output data logging](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/BPV%20power%20output%20monitor.png)
 
-### 5. Algae solar cell Electrochemical characterization
+## 5. Algae solar cell Electrochemical characterization
 > > 1. Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
 > > ![polarisation curve experiment setup](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/electrochemical%20characterisation.jpeg)
 Wiring connection: connect the variable resistor in parallel to the algae solar cell.
