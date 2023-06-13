@@ -1,0 +1,88 @@
+# Welcome!
+
+Welcome to the Phytonet project documentation! I keep documenting my research process here to share the development of the project and the lessons learned. 
+
+## Sections:
+### 1. Canal phytoplankton Sampling
+
+Date: 17/11/2022
+**Materials & Equipment:**
+
+* Plankton net x 1 (fine meshed: 20 μm)
+* Washer / Extra weight
+* String (3- 5m)x 1
+* Scraper x 1
+* 50mL Falcon tubes x 6
+* Gloves x 1
+* 1 L plastic bottle
+* Marker Pen x 1
+* Camera
+* Fresh water for washing skin and hand sanitizer
+* Notebook
+
+![Plankton Net Sampling Kit](https://github.com/marialilokyee/phytonet/blob/96ce8fbaae1b7b4feb8dbd651c7326e39a3d8269/Photos/planktonNetSamplingKit.jpg)
+🗺️ Sampling Location Map: https://www.google.com/maps/d/edit?mid=1AEjaNbHQb64c-hDP7qHamCnTM_8B-Yk&usp=share_link 
+
+Sampling Methods:
+
+1. Ensure rope is securely fastened at the plankton net opening and that the dead end
+is tied to the boat.
+2. At the designated site, deploy the net while the boat is underway. Do not lower the
+net until you instructed to do so. Lower the collecting vessel end first, paying out
+the tow line slowly as the net moves away from the boat.
+3. Net hauls may be made at the surface or at any desired depth. If the sample is to
+be taken at some depth beneath the surface, a depressor weight may be attached to
+the towing line in front of the net.
+4. The plankton net will be towed by slowly moving the boat in circles, or in a
+horizontal direction at depth 0.5-1m bellow the surface in order to account for
+horizontal patchiness of algal species.
+5. Generally the towing speed should not exceed 1 ms‐1
+ (2 knots). When nets with
+fine meshes (less than 20 μm) are used, speed even below 0.3 ms‐1
+ (0.5 knot) is
+advisable in order to reduce clogging to minimum.
+6. Record the following information in your journal or on plankton report forms:
+date, location (station number), tow sample number, diameter of net, mesh size of
+net, start time of two, and vessel or current speed. Write the same information on a
+sample label for the collection bottle.
+7. Watch the net at all times and inform the skipper immediately if the net comes
+close to the boat props.
+8. At the end of the tow, pull the net back into the boat. Keep the mouth of the net
+up, and the collection vessel end down. Record the end time of tow in your
+notebook.
+9. Gently wash down the outside of the net with seawater. This action flushes any
+plankton stuck in the netting into the sample bottle.
+10. Remove the plankton collection vessel (or open its end) and empty the plankton
+into a sample bottle. The collection may be preserved for later analysis.
+11. Wash the net without the collection vessel end 2-3 times by dipping into the
+water. Also wash the end sample bottle and re-attach it to the end of the net for the
+next deployment.
+12. Analyze the sample.
+
+![Plankton Net Towing](https://github.com/marialilokyee/phytonet/blob/b7a3e65ab3ed02c489e76666a01700c676a33baf/Photos/planktonNetSampling.jpeg)
+
+
+### 2. Biofilm formation experiment
+
+### 3. Algae solar cell prototypes
+Prototype v1
+
+Prototype v2
+
+### 4. Power monitoring
+INA219 current and voltage sensor circuit
+Data logging to Thingspeak
+![Thingspeak Power Output data logging](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/BPV%20power%20output%20monitor.png)
+
+### 5. Algae solar cell Electrochemical characterization
+> > 1. Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
+> > ![polarisation curve experiment setup](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/electrochemical%20characterisation.jpeg)
+> > 1. The BPV voltage is measured at variable external loads (170Ω-10MΩ).
+> > 1. Peak power and current measurement:
+> > 1. Put the BPV setup under a stable light source.
+> > 1. Measure light intensity in Wm-2 and umol-2s-1
+> > 1. Measure temperature in ℃
+> > 1. Measure voltage in mV
+> > 1. Measure current in mA
+> > 1. Measure current in mA
+
