@@ -48,14 +48,14 @@ close to the boat props.
 8. At the end of the tow, pull the net back into the boat. Keep the mouth of the net
 up, and the collection vessel end down. Record the end time of tow in your
 notebook.
-9. Gently wash down the outside of the net with seawater. This action flushes any
+9. Gently wash down the outside of the net with water from the sampling site. This action flushes any
 plankton stuck in the netting into the sample bottle.
 10. Remove the plankton collection vessel (or open its end) and empty the plankton
 into a sample bottle. The collection may be preserved for later analysis.
 11. Wash the net without the collection vessel end 2-3 times by dipping into the
 water. Also wash the end sample bottle and re-attach it to the end of the net for the
 next deployment.
-12. Analyze the sample.
+12. Analyze the sample under a microscope.
 
 ![Plankton Net Towing](https://github.com/marialilokyee/phytonet/blob/b7a3e65ab3ed02c489e76666a01700c676a33baf/Photos/planktonNetSampling.jpeg)
 ![other plankton sampling methods](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/planktonSampling.png)
