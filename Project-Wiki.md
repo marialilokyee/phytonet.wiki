@@ -1,4 +1,3 @@
-# Welcome!
 
 Welcome to the Phytonet project documentation! I keep documenting my research process here to share the development of the project and the lessons learned. 
 
@@ -77,9 +76,11 @@ prototype v1 internal structure
 Cathode made with stainless steel sheet, carbon cloth, silicon gasket and 3D printed chamber.
 
 ![top view of fully assembly BPV](https://github.com/marialilokyee/phytonet/blob/28cbf76bbb96bb9e6d28b7c147e5343c0b29bd67/Photos/prototype%20v1%20copy.jpeg)
+
 Fully assembled with aluminum anode and cathode (top view)
 
 **Prototype v2**
+
 
 ### 4. Power monitoring
 INA219 current and voltage sensor circuit
@@ -98,3 +99,5 @@ Data logging to Thingspeak
 > > 1. Measure current in mA
 > > 1. Measure current in mA
 
+**Results:**
+![polarisation curve of prototype v1](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/polarisation%20curve_prototype%20v1.png)
