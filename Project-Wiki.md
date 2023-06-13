@@ -66,11 +66,20 @@ Microscopic Images of plankton community in Regent's Canal:
 ![Canal plankton community](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/phytoplankton-community.png)
 
 ### 2. Biofilm formation experiment
+![Biofilm formation experiment ](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/biofilm%20experiment.jpeg)
 
 ### 3. Algae solar cell prototypes
-Prototype v1
+**Prototype v1**
+![prototype v1 internal structure](https://github.com/marialilokyee/phytonet/blob/28cbf76bbb96bb9e6d28b7c147e5343c0b29bd67/Photos/prototype%20v1_inner.jpeg)
+prototype v1 internal structure
 
-Prototype v2
+![cathode](https://github.com/marialilokyee/phytonet/blob/28cbf76bbb96bb9e6d28b7c147e5343c0b29bd67/Photos/prototype%20v1_cathode.jpeg)
+Cathode made with stainless steel sheet, carbon cloth, silicon gasket and 3D printed chamber.
+
+![top view of fully assembly BPV](https://github.com/marialilokyee/phytonet/blob/28cbf76bbb96bb9e6d28b7c147e5343c0b29bd67/Photos/prototype%20v1%20copy.jpeg)
+Fully assembled with aluminum anode and cathode (top view)
+
+**Prototype v2**
 
 ### 4. Power monitoring
 INA219 current and voltage sensor circuit
