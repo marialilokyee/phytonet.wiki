@@ -88,10 +88,13 @@ Fully assembled with aluminum anode and cathode (top view)
 
 
 Test in the water tank
+
 ![prototype v1 in water tank test](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/prototype%20v1_test1.jpeg)
+
 A few issues are found.
 - The fully assembled unit is quite heavy as there are lots of metal parts.
 - There are several leakages along the edges. 
+![water leakag](https://github.com/marialilokyee/phytonet/blob/77230e4a604e903549c1dd75e8a97d39d977b302/Photos/prototype%20v1_leak.jpeg)
 
 Next step: 
 - explore different material use and shape of the cathode design
@@ -103,12 +106,24 @@ Prototype v2 design:
 
 ![BPV prototype v2 parts](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/prototype%20v2%20copy.jpeg)
 Parts to be assembled of prototype v2
+![BPV prototype v2 cathode]
+(https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/Tube%20BPV.JPG)
+Assembled cathode
+![BPV prototype v2 anode]
+(https://github.com/marialilokyee/phytonet/blob/77230e4a604e903549c1dd75e8a97d39d977b302/Photos/assembled%20anode.jpeg)
+Assembled anode
 
 ![Algae solar cell wiring diagram](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/algae%20solar%20cell_in%20series.png)
 Algae solar cell wiring diagram
 
 ![Connecting 4 algae solar cells in series](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/wiring_in%20series.jpeg)
 Connecting 4 algae solar cells in series
+
+![prototype v2 test](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/prototype%20v2_watertank.jpeg)
+Testing in the water tank (1 unit)
+
+![prototype v2 field test](https://github.com/marialilokyee/phytonet/blob/77230e4a604e903549c1dd75e8a97d39d977b302/Photos/prototype%20v2_field%20test.jpeg)
+Field test in the canal to test the structural stability and buoyancy.
 
 ## 4. Power monitoring
 INA219 current and voltage sensor circuit
@@ -117,17 +132,16 @@ Thinkspeak channel: [here](https://thingspeak.com/channels/2088221)
 ![Thingspeak Power Output data logging](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/BPV%20power%20output%20monitor.png)
 
 ## 5. Algae solar cell Electrochemical characterization
-> > 1. Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
-> > ![polarisation curve experiment setup](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/electrochemical%20characterisation.jpeg)
+1. Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
+![polarisation curve experiment setup](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/electrochemical%20characterisation.jpeg)
 Wiring connection: connect the variable resistor in parallel to the algae solar cell.
-> > 1. The BPV voltage is measured at variable external loads (170Ω-10MΩ).
-> > 1. Peak power and current measurement:
-> > 1. Put the BPV setup under a stable light source.
-> > 1. Measure light intensity in Wm-2 and umol-2s-1
-> > 1. Measure temperature in ℃
-> > 1. Measure voltage in mV
-> > 1. Measure current in mA
-> > 1. Measure current in mA
+The BPV voltage is measured at variable external loads (170Ω-10MΩ).
+Peak power and current measurement:
+1. Put the BPV setup under a stable light source.
+1. Measure light intensity in Wm-2 and umol-2s-1
+1. Measure temperature in ℃
+1. Measure voltage in mV
+1. Measure current in mA
 
 **Results:**
 ![polarisation curve of prototype v1](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/polarisation%20curve_prototype%20v1.png)
