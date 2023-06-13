@@ -60,7 +60,10 @@ next deployment.
 12. Analyze the sample.
 
 ![Plankton Net Towing](https://github.com/marialilokyee/phytonet/blob/b7a3e65ab3ed02c489e76666a01700c676a33baf/Photos/planktonNetSampling.jpeg)
+![other plankton sampling methods](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/planktonSampling.png)
 
+Microscopic Images of plankton community in Regent's Canal:
+![Canal plankton community](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/phytoplankton-community.png)
 
 ### 2. Biofilm formation experiment
 
