@@ -1,7 +1,6 @@
 
 Welcome to the Phytonet project documentation! I keep documenting my research process here to share the development of the project and the lessons learned. 
 
-Sections:
 ## 1. Canal phytoplankton Sampling
 
 Date: 17/11/2022
@@ -106,11 +105,11 @@ Prototype v2 design:
 
 ![BPV prototype v2 parts](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/prototype%20v2%20copy.jpeg)
 Parts to be assembled of prototype v2
-![BPV prototype v2 cathode]
-(https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/Tube%20BPV.JPG)
+
+![BPV prototype v2 cathode](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/Tube%20BPV.JPG)
 Assembled cathode
-![BPV prototype v2 anode]
-(https://github.com/marialilokyee/phytonet/blob/77230e4a604e903549c1dd75e8a97d39d977b302/Photos/assembled%20anode.jpeg)
+
+![BPV prototype v2 anode](https://github.com/marialilokyee/phytonet/blob/77230e4a604e903549c1dd75e8a97d39d977b302/Photos/assembled%20anode.jpeg)
 Assembled anode
 
 ![Algae solar cell wiring diagram](https://github.com/marialilokyee/phytonet/blob/75a51021f7bad9160a3c0e2f6c77cf8b7c8bf0c5/Photos/algae%20solar%20cell_in%20series.png)
@@ -134,8 +133,10 @@ Thinkspeak channel: [here](https://thingspeak.com/channels/2088221)
 ## 5. Algae solar cell Electrochemical characterization
 1. Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
 ![polarisation curve experiment setup](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/electrochemical%20characterisation.jpeg)
+
 Wiring connection: connect the variable resistor in parallel to the algae solar cell.
 The BPV voltage is measured at variable external loads (170Ω-10MΩ).
+
 Peak power and current measurement:
 1. Put the BPV setup under a stable light source.
 1. Measure light intensity in Wm-2 and umol-2s-1
