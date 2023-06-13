@@ -62,9 +62,12 @@ next deployment.
 
 Microscopic Images of plankton community in Regent's Canal:
 ![Canal plankton community](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/phytoplankton-community.png)
+>> More documentation coming soon!
+
 
 ## 2. Biofilm formation experiment
 ![Biofilm formation experiment ](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/biofilm%20experiment.jpeg)
+>> More documentation coming soon!
 
 ## 3. Algae solar cell prototypes
 ### Prototype v1
