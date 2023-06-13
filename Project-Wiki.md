@@ -68,7 +68,13 @@ Microscopic Images of plankton community in Regent's Canal:
 ![Biofilm formation experiment ](https://github.com/marialilokyee/phytonet/blob/0b2948e438e915cce4c3ffae57cc87edd4aa05ce/Photos/biofilm%20experiment.jpeg)
 
 ### 3. Algae solar cell prototypes
-**Prototype v1**
+####Prototype v1
+
+Prototype v1 design:
+![anode](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/prototype%20v2%20copy.jpeg)
+Anode
+![cathode](https://github.com/marialilokyee/phytonet/blob/0ba54b1826487fd5faab03bf3366e6c48eb58fa3/Photos/Cathode_200x200_Drawing%20v17.jpg)
+ 
 ![prototype v1 internal structure](https://github.com/marialilokyee/phytonet/blob/28cbf76bbb96bb9e6d28b7c147e5343c0b29bd67/Photos/prototype%20v1_inner.jpeg)
 prototype v1 internal structure
 
@@ -79,17 +85,35 @@ Cathode made with stainless steel sheet, carbon cloth, silicon gasket and 3D pri
 
 Fully assembled with aluminum anode and cathode (top view)
 
-**Prototype v2**
 
+Test in the water tank
+
+Test result:
+A few issues are found.
+- The fully assembled unit is quite heavy as there are lots of metal parts.
+- There are several leakages along the edges. 
+
+Next step: 
+- explore different material use and shape of the cathode design
+- reduce the number of holes and openings between the cathode inner cavity and outside to minimize the chance of water leaks into the chamber
+
+#### Prototype v2
+Prototype v2 design:
+![prototype v2 design diagram](https://github.com/marialilokyee/phytonet/blob/0ba54b1826487fd5faab03bf3366e6c48eb58fa3/Photos/prototype%20v2_design%20diagram.png)
+
+![BPV prototype v2 parts](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/prototype%20v2%20copy.jpeg)
+Parts to be assembled of prototype v2
 
 ### 4. Power monitoring
 INA219 current and voltage sensor circuit
 Data logging to Thingspeak
+Thinkspeak channel: [here](https://thingspeak.com/channels/2088221)
 ![Thingspeak Power Output data logging](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/BPV%20power%20output%20monitor.png)
 
 ### 5. Algae solar cell Electrochemical characterization
 > > 1. Connect BPV to multimeter (Fluke)/ multi-channel ADC-20 high-resolution data logger (Pico Technology, St. Neots, UK) like the setup below:
 > > ![polarisation curve experiment setup](https://github.com/marialilokyee/phytonet/blob/50a2314e8bb7f5fc9ca67f87b3e8394eefa410d2/Photos/electrochemical%20characterisation.jpeg)
+Wiring connection: connect the variable resistor in parallel to the algae solar cell.
 > > 1. The BPV voltage is measured at variable external loads (170Ω-10MΩ).
 > > 1. Peak power and current measurement:
 > > 1. Put the BPV setup under a stable light source.
@@ -101,3 +125,4 @@ Data logging to Thingspeak
 
 **Results:**
 ![polarisation curve of prototype v1](https://github.com/marialilokyee/phytonet/blob/8151bbf5d9720e5892fefa8e102a6b33bf0f852f/Photos/polarisation%20curve_prototype%20v1.png)
+Prototype v1 generates a peak power of 3.4mW, and a maximum voltage of 1.28V
